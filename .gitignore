@@ -1,0 +1,39 @@
+# Node dependencies
+node_modules/
+
+# VitePress build output
+docs/.vitepress/dist/
+.vitepress/dist/
+dist/
+
+# Optional: lock files if you don't want to track them
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Optional: temporary files
+*.tmp
+*.temp
+
+# Optional: markdown preview caches
+*.cache/
